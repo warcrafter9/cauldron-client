@@ -1,0 +1,9 @@
+/build/
+/shared/build/
+/composeApp/.gradle/
+/.gradle/
+/.idea/
+/.kotlin/
+/.claude/
+/composeApp/build/
+
